@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YU Accountants | Clarity that grows your business</title>
+  <meta name="description" content="Modern, straight‑talking accountants helping SMEs turn numbers into growth. Accounting, Bookkeeping, and Fractional CFO services for construction, manufacturing, and tech sectors.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --navy:#0b2c52;  /* dark from logo */
+      --blue:#4fb3e5;  /* light from logo */
+      --ink:#0f1a2b;
+      --muted:#5a6b84;
+      --bg:#ffffff; 
+      --card:#f5f8fb;
+      --radius:18px;
+      --shadow:0 10px 25px rgba(15,26,43,0.08);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:"Inter",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;}
+    a{color:var(--navy);text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:min(1120px, 92%);margin-inline:auto}
+    header{position:sticky;top:0;background:#fff;border-bottom:1px solid #e8eef5;z-index:30}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{height:42px;width:auto}
+    .nav a{font-weight:600;margin-left:22px}
+    .btn{display:inline-block;padding:12px 18px;border-radius:999px;font-weight:700}
+    .btn-primary{background:var(--navy);color:#fff}
+    .btn-outline{border:2px solid var(--navy);color:var(--navy)}
+    .hero{padding:80px 0 40px;}
+    .grid{display:grid;gap:28px}
+    @media(min-width:900px){.hero .grid{grid-template-columns:1.1fr .9fr}}
+    .tag{display:inline-flex;gap:8px;align-items:center;background:var(--card);color:var(--navy);border:1px solid #dbe6f2;padding:8px 12px;border-radius:999px;font-weight:600}
+    h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:18px 0 14px}
+    p.lead{font-size:clamp(18px,2.3vw,20px);color:var(--muted);max-width:60ch}
+    .card{background:var(--card);border:1px solid #e6eef7;border-radius:var(--radius);box-shadow:var(--shadow)}
+    section{padding:60px 0}
+    .section-title{font-size:clamp(26px,4vw,36px);margin:0 0 16px}
+    .section-sub{color:var(--muted);margin:0 0 28px}
+    .features{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+    .feature{padding:22px;border-radius:var(--radius);background:#fff;border:1px solid #eaf1f8}
+    .feature h3{margin:10px 0 6px;font-size:18px}
+    .feature p{margin:0;color:#3c4a60}
+    .strip{background:linear-gradient(90deg, var(--navy), var(--blue));color:#fff}
+    .strip .container{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;padding:22px 0}
+    .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .kpi{background:#fff;border-radius:var(--radius);padding:20px;border-left:6px solid var(--blue)}
+    .kpi b{font-size:28px;color:var(--navy)}
+    .two-col{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+    .list{list-style:none;padding:0;margin:0}
+    .list li{display:flex;gap:10px;align-items:flex-start;margin:10px 0}
+    .tick{width:18px;height:18px;border:2px solid var(--blue);border-radius:4px;display:inline-block;position:relative;margin-top:3px}
+    .tick:after{content:"";position:absolute;left:3px;top:1px;width:8px;height:14px;border-right:3px solid var(--navy);border-bottom:3px solid var(--navy);transform:rotate(40deg)}
+    .pill{display:inline-block;background:#e7f5fd;color:var(--navy);padding:6px 10px;border-radius:999px;border:1px solid #cfe9f9;margin:4px 6px 0 0;font-weight:600}
+    .sectors{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+    .sector{padding:20px;background:#fff;border:1px solid #eaf1f8;border-radius:var(--radius)}
+    .sector h3{margin:10px 0}
+    .about{grid-template-columns:1.1fr .9fr}
+    footer{padding:40px 0;border-top:1px solid #e8eef5;color:#4a5a72}
+    .small{font-size:14px;color:#6a7a92}
+    form{display:grid;gap:14px}
+    input, textarea{width:100%;padding:12px 14px;border-radius:12px;border:1.5px solid #d5e2f1;font:inherit}
+    textarea{min-height:130px}
+  </style>
+  
+  <!-- Structured data for local business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "YU Accountants",
+    "url": "https://example.com",
+    "logo": "images/logo.png",
+    "areaServed": "United Kingdom",
+    "sameAs": [],
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "GB"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <!-- Replace images/logo.png with your uploaded logo path -->
+        <img src="images/logo.png" alt="YU Accountants logo">
+        <strong>YU Accountants</strong>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#sectors">Sectors</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-primary" href="#contact">Book a call</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container grid">
+      <div>
+        <span class="tag">Clarity • Growth • Profit</span>
+        <h1>Understand your numbers. <br> Grow with confidence.</h1>
+        <p class="lead">We’re modern, straight‑talking accountants who turn financial data into decisions. From day‑to‑day bookkeeping to part‑time CFO support, we help you keep more of what you earn.</p>
+        <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="#contact">Start the conversation</a>
+          <a class="btn btn-outline" href="#services">See what we do</a>
+        </div>
+        <div style="margin-top:16px">
+          <span class="pill">24‑hour response</span>
+          <span class="pill">Plain‑English reporting</span>
+          <span class="pill">Fixed monthly fee</span>
+        </div>
+      </div>
+      <div class="card" style="padding:22px">
+        <h3 style="margin:0 0 8px">At‑a‑glance performance</h3>
+        <p class="small">Example mini dashboard (we’ll tailor reports to your KPIs).</p>
+        <div class="kpis">
+          <div class="kpi"><b>£1.2m</b><div class="small">12‑mo revenue</div></div>
+          <div class="kpi"><b>38%</b><div class="small">Gross margin</div></div>
+          <div class="kpi"><b>96 days</b><div class="small">Cash runway</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title">Services</h2>
+      <p class="section-sub">Everything you need to stay compliant, informed, and ready to grow.</p>
+      <div class="grid features">
+        <article class="feature">
+          <h3>Accounting</h3>
+          <p>Year‑end accounts, corporation tax, VAT and payroll handled without the jargon. Quarterly reviews keep you on track.</p>
+          <ul class="list">
+            <li><span class="tick"></span>Statutory accounts & filings</li>
+            <li><span class="tick"></span>VAT returns & MTD</li>
+            <li><span class="tick"></span>Payroll & pensions</li>
+          </ul>
+        </article>
+        <article class="feature">
+          <h3>Bookkeeping</h3>
+          <p>Accurate, timely books with bank feeds and receipt capture. Get real‑time cashflow and profit visibility.</p>
+          <ul class="list">
+            <li><span class="tick"></span>Xero/QuickBooks setup</li>
+            <li><span class="tick"></span>Credit control & supplier bills</li>
+            <li><span class="tick"></span>Monthly management reports</li>
+          </ul>
+        </article>
+        <article class="feature">
+          <h3>Fractional CFO</h3>
+          <p>Part‑time strategic finance support: pricing, forecasting, funding prep and board‑level insight—without the full‑time cost.</p>
+          <ul class="list">
+            <li><span class="tick"></span>Budgets & cashflow forecasting</li>
+            <li><span class="tick"></span>KPI design & dashboards</li>
+            <li><span class="tick"></span>Profit‑improvement projects</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="container">
+      <strong>“When you understand your finances, you’re in control of your business—and your growth.”</strong>
+      <a class="btn" style="background:#fff;color:var(--navy)" href="#contact">Talk to an expert</a>
+    </div>
+  </div>
+
+  <section id="sectors">
+    <div class="container">
+      <h2 class="section-title">Sectors</h2>
+      <p class="section-sub">We work with ambitious SMEs across the UK, with specialist experience in:</p>
+      <div class="grid sectors">
+        <article class="sector">
+          <h3>Construction</h3>
+          <p>CIS, project tracking, WIP and cashflow control for builders and contractors.</p>
+        </article>
+        <article class="sector">
+          <h3>Manufacturing</h3>
+          <p>Costing, margin analysis and inventory insights to keep production profitable.</p>
+        </article>
+        <article class="sector">
+          <h3>Tech & Digital</h3>
+          <p>Recurring revenue, R&D claims and growth‑stage planning for SaaS and agencies.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container grid two-col">
+      <div>
+        <h2 class="section-title">About YU Accountants</h2>
+        <p>We believe accounting should be clear, quick and genuinely useful. That means fast responses, plain‑English reporting and advice you can act on today—not just at year end.</p>
+        <ul class="list">
+          <li><span class="tick"></span>Friendly, no‑jargon support</li>
+          <li><span class="tick"></span>Cloud tools for real‑time visibility</li>
+          <li><span class="tick"></span>Fixed fees with no surprises</li>
+        </ul>
+      </div>
+      <div class="card" style="padding:20px">
+        <h3 style="margin-top:0">What working with us feels like</h3>
+        <p class="small">A simple, transparent process from day one.</p>
+        <ol>
+          <li><b>Discovery call</b> – we learn about your goals and challenges.</li>
+          <li><b>Numbers health‑check</b> – quick review of books & systems.</li>
+          <li><b>Action plan</b> – clear steps to improve cash, profit & control.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container grid two-col">
+      <div>
+        <h2 class="section-title">Let’s talk</h2>
+        <p class="section-sub">Have questions or ready to get started? Send a message and we’ll reply within one business day.</p>
+        <!-- Use Formspree or your preferred form handler -->
+        <form action="https://formspree.io/f/your-id" method="POST">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Email address" required>
+          <input type="tel" name="phone" placeholder="Phone (optional)">
+          <textarea name="message" placeholder="Tell us a bit about your business…" required></textarea>
+          <button class="btn btn-primary" type="submit">Send message</button>
+        </form>
+      </div>
+      <div>
+        <div class="card" style="padding:20px">
+          <h3 style="margin:0 0 6px">Details</h3>
+          <p class="small">Add your address and phone number here once you’re ready.</p>
+          <p class="small">Email: hello@yourdomain.co.uk<br>Phone: 01234 567890</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between;align-items:center">
+      <div class="small">© <span id="y"></span> YU Accountants. All rights reserved.</div>
+      <div class="small"><a href="#">Privacy</a> · <a href="#">Terms</a></div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
